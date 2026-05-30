@@ -1,0 +1,10 @@
+.env
+payment.exe
+*.log
+payment-linux-amd64
+codex_payment_102_ed25519*
+known_hosts_102
+NUL
+patch_notif_webhook_102.js
+payload-*.json
+server_102_notif_webhook.js
